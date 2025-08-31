@@ -1,0 +1,91 @@
+/* Marketplace.css */
+
+.marketplace-container {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.marketplace-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #2e7d32; /* dark green */
+  text-align: center;
+}
+
+.marketplace-search {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+
+.input-group input {
+  padding: 10px 15px;
+  font-size: 1rem;
+}
+
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.no-image-placeholder {
+  height: 220px;
+  background-color: #f8f8f8;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.card-body {
+  padding: 15px;
+  flex-grow: 1;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.card-price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+@media (max-width: 768px) {
+  .marketplace-search {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .card-img-top,
+  .no-image-placeholder {
+    height: 180px;
+  }
+}
